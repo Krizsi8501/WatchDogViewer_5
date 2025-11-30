@@ -1,0 +1,11 @@
+# service base url (include port), például:
+service_url = http://127.0.0.1:5005
+
+# frissítési idő másodpercben (egész számok)
+refresh_service = 1
+refresh_programs = 2
+refresh_system = 2
+refresh_logs = 5
+
+# log tail méret
+logs_tail = 200
